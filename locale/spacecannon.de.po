@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-04 11:18-0500\n"
-"PO-Revision-Date: 2026-12-01 20:45+0000\n"
-"Last-Translator: Weblate Admin <admin@translate.luanti.ch>\n"
+"PO-Revision-Date: 2026-12-07 05:55+0000\n"
+"Last-Translator: Wuzzy <Wuzzy@disroot.org>\n"
 "Language-Team: German <https://translate.luanti.ch/projects/mt-mods/"
 "spacecannon/de/>\n"
 "Language: de\n"
@@ -21,33 +21,35 @@ msgstr ""
 
 #: ammo.lua:4
 msgid "Railgun slug"
-msgstr ""
+msgstr "Schienengewehrpatrone"
 
 #: cannon.lua:210
 msgid ""
 "Power: @1/@2 Store: @3\n"
 "@4: @5"
 msgstr ""
+"Energie: @1/@2 Speicher: @3\n"
+"@4: @5"
 
 #: cannon.lua:296
 msgid "Ion cannon"
-msgstr ""
+msgstr "Ionenkanone"
 
 #: cannon.lua:297
 msgid "fast, low damage"
-msgstr "schnell, kleiner Schaden"
+msgstr "schnell, geringer Schaden"
 
 #: cannon.lua:310
 msgid "Plasma cannon"
-msgstr ""
+msgstr "Plasmakanone"
 
 #: cannon.lua:311
 msgid "medium speed, medium damage"
-msgstr "mittlere Geschwindigkeit, mittlerer Schaden"
+msgstr "mittelschnell, mittlerer Schaden"
 
 #: cannon.lua:324
 msgid "Nova cannon"
-msgstr ""
+msgstr "Novakanone"
 
 #: cannon.lua:325
 msgid "slow, heavy damage"
@@ -55,19 +57,19 @@ msgstr "langsam, großer Schaden"
 
 #: cannon.lua:342
 msgid "Railgun cannon"
-msgstr ""
+msgstr "Schienengewehrkanone"
 
 #: cannon.lua:343
 msgid "fast, 2x penetrating damage"
-msgstr ""
+msgstr "schnell, 2× Durchschussschaden"
 
 #: cannon.lua:366
 msgid "Helical railgun cannon"
-msgstr ""
+msgstr "Helixschienengewehrkanone"
 
 #: cannon.lua:367
 msgid "fast, 4x penetrating damage"
-msgstr ""
+msgstr "schnell, 4× Durchschussschaden"
 
 #: util.lua:19
 msgid "Ammunition"
@@ -75,11 +77,11 @@ msgstr "Munition"
 
 #: util.lua:30 util.lua:55
 msgid "Digiline Channel"
-msgstr ""
+msgstr "Digiline-Kanal"
 
 #: util.lua:35 util.lua:60
 msgid "Set"
-msgstr ""
+msgstr "Setzen"
 
 #: util.lua:48
 msgid "Fire"
